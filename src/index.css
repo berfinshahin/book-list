@@ -1,0 +1,124 @@
+@import url("https://fonts.googleapis.com/css2?family=Lora:wght@400;600&family=Playfair+Display:wght@600;700&display=swap");
+
+:root {
+  --cream: #f6efe3;
+  --paper: #fffaf1;
+  --brown: #4a3427;
+  --brown-soft: #8a7566;
+  --burgundy: #7b2d3b;
+  --burgundy-dark: #5f2230;
+  --gold: #c9a227;
+}
+
+body {
+  background-color: var(--cream);
+  color: var(--brown);
+  font-family: "Lora", Georgia, serif;
+}
+
+h1,
+h2,
+h5 {
+  font-family: "Playfair Display", Georgia, serif;
+}
+
+/* Başlık bölümü */
+.hero {
+  background: linear-gradient(135deg, var(--burgundy), #3b1f27);
+  color: var(--cream);
+  padding: 3rem 1rem;
+  text-align: center;
+  border-bottom: 5px solid var(--gold);
+}
+
+.hero-title {
+  font-weight: 700;
+  margin-bottom: 0.5rem;
+}
+
+.hero-subtitle {
+  color: #e9dcc4;
+  font-style: italic;
+}
+
+/* Kartlar ve form */
+.card {
+  background-color: var(--paper);
+  border: 1px solid #e6d9c0;
+  border-radius: 12px;
+}
+
+.book-card {
+  border-top: 6px solid var(--gold);
+  box-shadow: 0 2px 8px rgba(74, 52, 39, 0.12);
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+.book-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 22px rgba(74, 52, 39, 0.22);
+}
+
+.card-subtitle {
+  color: var(--brown-soft) !important;
+}
+
+/* Durum renkleri */
+.book-card.status-want-read {
+  border-top-color: #2b5fa6;
+}
+.book-card.status-read {
+  border-top-color: #2e8b3d;
+}
+.book-card.status-want-buy {
+  border-top-color: #d9650b;
+}
+
+.status-badge {
+  display: inline-block;
+  padding: 0.25rem 0.7rem;
+  border-radius: 999px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: #fff;
+  margin-bottom: 0.75rem;
+}
+.status-badge.status-want-read {
+  background-color: #2b5fa6;
+}
+.status-badge.status-read {
+  background-color: #2e8b3d;
+}
+.status-badge.status-want-buy {
+  background-color: #d9650b;
+}
+
+/* Form alanları */
+.form-control:focus,
+.form-select:focus {
+  border-color: var(--burgundy);
+  box-shadow: 0 0 0 0.2rem rgba(123, 45, 59, 0.2);
+}
+
+/* Butonlar */
+.btn-primary {
+  --bs-btn-bg: var(--burgundy);
+  --bs-btn-border-color: var(--burgundy);
+  --bs-btn-hover-bg: var(--burgundy-dark);
+  --bs-btn-hover-border-color: var(--burgundy-dark);
+  --bs-btn-active-bg: var(--burgundy-dark);
+  --bs-btn-active-border-color: var(--burgundy-dark);
+}
+
+.btn-outline-danger {
+  --bs-btn-color: var(--burgundy);
+  --bs-btn-border-color: var(--burgundy);
+  --bs-btn-hover-bg: var(--burgundy);
+  --bs-btn-hover-border-color: var(--burgundy);
+  --bs-btn-hover-color: #fff;
+  --bs-btn-active-bg: var(--burgundy-dark);
+  --bs-btn-active-border-color: var(--burgundy-dark);
+  --bs-btn-active-color: #fff;
+}
